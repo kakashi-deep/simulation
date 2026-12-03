@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:01:15.954124+00:00",
+  "updatedAt": "2026-12-03T19:45:49.422950+00:00",
   "count": 975,
   "filter": "Yok",
   "funds": [
@@ -20252,7 +20252,7 @@
       "name": "BULLS PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "founder": "BULLS PORTFÖY YÖNETİMİ ANONİM ŞİRKETİ",
       "fundType": "YAT",
-      "price": 1.152531,
+      "price": 1.152532,
       "priceDate": "2026-12-03",
       "dailyReturn": -0.011885469189745333,
       "weeklyReturn": null,
@@ -20276,11 +20276,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 1.152531,
-          "changePercent": -0.011885469189745333
+          "price": 1.152532,
+          "changePercent": -0.01179871394019232
         }
       ],
-      "portfolioSize": 36610304.58,
+      "portfolioSize": 36610320.52,
       "investorCount": 1463
     },
     {
@@ -48800,12 +48800,12 @@
       "name": "AKTİF PORTFÖY İKİNCİ FON SEPETİ FONU",
       "founder": "AKTİF PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 2.9495,
+      "price": 2.953033,
       "priceDate": "2026-12-03",
       "dailyReturn": 0.0,
-      "weeklyReturn": 0.03232100420986953,
-      "monthlyReturn": -2.091903818697912,
-      "consecutiveUpDays": 0,
+      "weeklyReturn": 0.15214273335307152,
+      "monthlyReturn": -1.9746265500732159,
+      "consecutiveUpDays": 2,
       "priceHistory": [
         {
           "date": "2026-09-23",
@@ -49059,11 +49059,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 2.9495,
-          "changePercent": 0.0
+          "price": 2.953033,
+          "changePercent": 0.11978301407018167
         }
       ],
-      "portfolioSize": 20801709.02,
+      "portfolioSize": 20776124.94,
       "investorCount": 326
     },
     {
@@ -69787,11 +69787,11 @@
       "name": "AKTİF PORTFÖY ÜÇÜNCÜ FON SEPETİ FONU",
       "founder": "AKTİF PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 4.48863,
+      "price": 4.485554,
       "priceDate": "2026-12-03",
       "dailyReturn": 0.0,
-      "weeklyReturn": 0.11542437695927552,
-      "monthlyReturn": 6.736029006818914,
+      "weeklyReturn": 0.0468165733792222,
+      "monthlyReturn": 6.662884188639427,
       "consecutiveUpDays": 0,
       "priceHistory": [
         {
@@ -70046,11 +70046,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 4.48863,
-          "changePercent": 0.0
+          "price": 4.485554,
+          "changePercent": -0.06852870474955786
         }
       ],
-      "portfolioSize": 1583880.48,
+      "portfolioSize": 2292557.8,
       "investorCount": 83
     },
     {
@@ -111678,12 +111678,12 @@
       "name": "İSTANBUL PORTFÖY İSTATİSTİKSEL ARBİTRAJ SERBEST FON",
       "founder": "İSTANBUL PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 7.72614,
+      "price": 7.729117,
       "priceDate": "2026-12-03",
       "dailyReturn": -0.028647756042235926,
-      "weeklyReturn": 1.095861373209169,
-      "monthlyReturn": 3.8028142332764054,
-      "consecutiveUpDays": 0,
+      "weeklyReturn": 1.1348151559917745,
+      "monthlyReturn": 3.8428110464292113,
+      "consecutiveUpDays": 2,
       "priceHistory": [
         {
           "date": "2026-09-23",
@@ -111937,11 +111937,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 7.72614,
-          "changePercent": -0.028647756042235926
+          "price": 7.729117,
+          "changePercent": 0.009872736160884724
         }
       ],
-      "portfolioSize": 112445568.95,
+      "portfolioSize": 112488903.1,
       "investorCount": 41
     },
     {
@@ -115231,12 +115231,12 @@
       "name": "İSTANBUL PORTFÖY BİRİNCİ FON SEPETİ SERBEST FON",
       "founder": "İSTANBUL PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 8.789436,
+      "price": 8.795883,
       "priceDate": "2026-12-03",
       "dailyReturn": -0.002070624684719752,
-      "weeklyReturn": 0.36023529419824724,
-      "monthlyReturn": 2.084693920809024,
-      "consecutiveUpDays": 0,
+      "weeklyReturn": 0.43384894096029897,
+      "monthlyReturn": 2.159572447907625,
+      "consecutiveUpDays": 5,
       "priceHistory": [
         {
           "date": "2026-09-23",
@@ -115490,11 +115490,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 8.789436,
-          "changePercent": -0.002070624684719752
+          "price": 8.795883,
+          "changePercent": 0.07127727280069596
         }
       ],
-      "portfolioSize": 118606541.67,
+      "portfolioSize": 118693535.1,
       "investorCount": 32
     },
     {
@@ -140126,11 +140126,11 @@
       "name": "AKTİF PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "founder": "AKTİF PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 6.952206,
+      "price": 6.919931,
       "priceDate": "2026-12-03",
       "dailyReturn": 0.0,
-      "weeklyReturn": 4.24303982409958,
-      "monthlyReturn": -8.739664108381302,
+      "weeklyReturn": 3.759100753490504,
+      "monthlyReturn": -9.163332126978853,
       "consecutiveUpDays": 0,
       "priceHistory": [
         {
@@ -140385,11 +140385,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 6.952206,
-          "changePercent": 0.0
+          "price": 6.919931,
+          "changePercent": -0.46424113439676956
         }
       ],
-      "portfolioSize": 44756783.9,
+      "portfolioSize": 44530424.01,
       "investorCount": 653
     },
     {
@@ -140397,11 +140397,11 @@
       "name": "AKTİF PORTFÖY GÜMÜŞ FON SEPETİ FONU",
       "founder": "AKTİF PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 8.093821,
+      "price": 8.09184,
       "priceDate": "2026-12-03",
       "dailyReturn": 0.0,
-      "weeklyReturn": 2.945077828021959,
-      "monthlyReturn": -19.656612271051273,
+      "weeklyReturn": 2.919881545675539,
+      "monthlyReturn": -19.676276685558474,
       "consecutiveUpDays": 0,
       "priceHistory": [
         {
@@ -140656,11 +140656,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 8.093821,
-          "changePercent": 0.0
+          "price": 8.09184,
+          "changePercent": -0.024475460972026398
         }
       ],
-      "portfolioSize": 574958288.42,
+      "portfolioSize": 573112488.97,
       "investorCount": 5822
     },
     {
@@ -147006,12 +147006,12 @@
       "name": "AKTİF PORTFÖY TARIM VE SÜRDÜRÜLEBİLİRLİK FON SEPETİ FONU",
       "founder": "AKTİF PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 2.60942,
+      "price": 2.6163,
       "priceDate": "2026-12-03",
       "dailyReturn": 0.0,
-      "weeklyReturn": 3.1766084202127147,
-      "monthlyReturn": -1.7514346161072396,
-      "consecutiveUpDays": 0,
+      "weeklyReturn": 3.448643993608734,
+      "monthlyReturn": -1.492392327077049,
+      "consecutiveUpDays": 5,
       "priceHistory": [
         {
           "date": "2026-09-23",
@@ -147265,11 +147265,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 2.60942,
-          "changePercent": 0.0
+          "price": 2.6163,
+          "changePercent": 0.26366012370564246
         }
       ],
-      "portfolioSize": 23665700.63,
+      "portfolioSize": 23735067.8,
       "investorCount": 515
     },
     {
@@ -149546,11 +149546,11 @@
       "name": "NEO PORTFÖY BİRİNCİ FON SEPETİ FONU",
       "founder": "NEO PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 5.812999,
+      "price": 5.814196,
       "priceDate": "2026-12-03",
       "dailyReturn": 0.08974158315377834,
-      "weeklyReturn": -0.3001629362833413,
-      "monthlyReturn": 1.8651685550774646,
+      "weeklyReturn": -0.2796329645827952,
+      "monthlyReturn": 1.8861444070878406,
       "consecutiveUpDays": 3,
       "priceHistory": [
         {
@@ -149805,11 +149805,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 5.812999,
-          "changePercent": 0.08974158315377834
+          "price": 5.814196,
+          "changePercent": 0.1103518431374922
         }
       ],
-      "portfolioSize": 846124803.33,
+      "portfolioSize": 846299046.88,
       "investorCount": 105
     },
     {
@@ -171056,11 +171056,11 @@
       "name": "QNB PORTFÖY EMTİA FON SEPETİ FONU",
       "founder": "QNB PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 3.377785,
+      "price": 3.380967,
       "priceDate": "2026-12-03",
       "dailyReturn": 1.518455715239727,
-      "weeklyReturn": 2.8212188042695634,
-      "monthlyReturn": -6.795400951531083,
+      "weeklyReturn": 2.918080244010462,
+      "monthlyReturn": -6.707598727833528,
       "consecutiveUpDays": 2,
       "priceHistory": [
         {
@@ -171315,11 +171315,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 3.377785,
-          "changePercent": 1.518455715239727
+          "price": 3.380967,
+          "changePercent": 1.6140899033499583
         }
       ],
-      "portfolioSize": 615052351.25,
+      "portfolioSize": 615631713.89,
       "investorCount": 2664
     },
     {
@@ -174931,11 +174931,11 @@
       "name": "ROTA PORTFÖY PİL TEKNOLOJİLERİ VE ENERJİ FON SEPETİ FONU",
       "founder": "ROTA PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 3.376426,
+      "price": 3.387615,
       "priceDate": "2026-12-03",
       "dailyReturn": 0.6164063317162988,
-      "weeklyReturn": 4.019366849673698,
-      "monthlyReturn": -6.855132487098328,
+      "weeklyReturn": 4.364072374296772,
+      "monthlyReturn": -6.546463520977985,
       "consecutiveUpDays": 5,
       "priceHistory": [
         {
@@ -175190,11 +175190,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 3.376426,
-          "changePercent": 0.6164063317162988
+          "price": 3.387615,
+          "changePercent": 0.9498349246857768
         }
       ],
-      "portfolioSize": 228040024.18,
+      "portfolioSize": 228795751.28,
       "investorCount": 5111
     },
     {
@@ -190491,11 +190491,11 @@
       "name": "ROTA PORTFÖY ENERJİ VE METAL FON SEPETİ FONU",
       "founder": "ROTA PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 1.080911,
+      "price": 1.081133,
       "priceDate": "2026-12-03",
       "dailyReturn": 1.1586946552740658,
-      "weeklyReturn": 2.9961875885568605,
-      "monthlyReturn": -7.059821946006008,
+      "weeklyReturn": 3.0173411836675164,
+      "monthlyReturn": -7.040733677380763,
       "consecutiveUpDays": 2,
       "priceHistory": [
         {
@@ -190750,11 +190750,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 1.080911,
-          "changePercent": 1.1586946552740658
+          "price": 1.081133,
+          "changePercent": 1.1794708618382188
         }
       ],
-      "portfolioSize": 59351669.34,
+      "portfolioSize": 59363847.46,
       "investorCount": 309
     },
     {
@@ -204402,11 +204402,11 @@
       "name": "AKTİF PORTFÖY KATILIM FON SEPETİ FONU",
       "founder": "AKTİF PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 2.156593,
+      "price": 2.155622,
       "priceDate": "2026-12-03",
       "dailyReturn": 0.0,
-      "weeklyReturn": 0.30142615826524194,
-      "monthlyReturn": -1.1340782302181627,
+      "weeklyReturn": 0.2562657201113303,
+      "monthlyReturn": -1.1785923365138065,
       "consecutiveUpDays": 0,
       "priceHistory": [
         {
@@ -204676,11 +204676,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 2.156593,
-          "changePercent": 0.0
+          "price": 2.155622,
+          "changePercent": -0.045024721864525816
         }
       ],
-      "portfolioSize": 72466561.5,
+      "portfolioSize": 71941471.4,
       "investorCount": 612
     },
     {
@@ -225139,11 +225139,11 @@
       "name": "ÜNLÜ PORTFÖY DEĞER YATIRIMLARI SERBEST FON",
       "founder": "ÜNLÜ PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 0.270118,
+      "price": 0.270155,
       "priceDate": "2026-12-03",
       "dailyReturn": 0.1657575341805499,
-      "weeklyReturn": 0.9700100552102113,
-      "monthlyReturn": 1.453913095734417,
+      "weeklyReturn": 0.9838406417392028,
+      "monthlyReturn": 1.4678099659338761,
       "consecutiveUpDays": 5,
       "priceHistory": [
         {
@@ -225398,11 +225398,11 @@
         },
         {
           "date": "2026-12-03",
-          "price": 0.270118,
-          "changePercent": 0.1657575341805499
+          "price": 0.270155,
+          "changePercent": 0.17947795647288156
         }
       ],
-      "portfolioSize": 1129816631.27,
+      "portfolioSize": 1129974056.5,
       "investorCount": 282
     },
     {
