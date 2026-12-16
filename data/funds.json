@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:44:53.263859+00:00",
+  "updatedAt": "2026-12-16T17:28:07.928087+00:00",
   "count": 973,
   "filter": "Yok",
   "funds": [
@@ -134850,11 +134850,11 @@
       "name": "İSTANBUL PORTFÖY BİRİNCİ FON SEPETİ SERBEST FON",
       "founder": "İSTANBUL PORTFÖY YÖNETİMİ A.Ş.",
       "fundType": "YAT",
-      "price": 8.867573,
+      "price": 8.87742,
       "priceDate": "2026-12-16",
       "dailyReturn": 0.01477510874649381,
-      "weeklyReturn": 0.6176574110152342,
-      "monthlyReturn": 2.512130550421168,
+      "weeklyReturn": 0.729388329105937,
+      "monthlyReturn": 2.6259651869705443,
       "consecutiveUpDays": 6,
       "priceHistory": [
         {
@@ -135154,11 +135154,11 @@
         },
         {
           "date": "2026-12-16",
-          "price": 8.867573,
-          "changePercent": 0.01477510874649381
+          "price": 8.87742,
+          "changePercent": 0.12583655594246132
         }
       ],
-      "portfolioSize": 119217563.37,
+      "portfolioSize": 119349948.52,
       "investorCount": 31
     },
     {
